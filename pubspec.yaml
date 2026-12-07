@@ -208,6 +208,9 @@ dev_dependencies:
   msix: ^3.16.9
 
 dependency_overrides:
+  nativeapi: ^0.6.3
+  nativeapi_flutter: ^0.6.3
+  cnativeapi: ^0.6.3
   # force isar_generator community fork to accept baseline isar.
   # generated files are identical, so there should be no incompatibilities
   # fork also allows custom build of linux arm binaries
